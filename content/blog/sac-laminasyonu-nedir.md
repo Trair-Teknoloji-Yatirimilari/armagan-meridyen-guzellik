@@ -52,6 +52,8 @@ Etki kalıcı değildir: oluşan tabaka yıkandıkça incelir ve saç uzadıkça
 - Düzleştirici ve maşayı ısı koruyucu ürünle kullanmak
 - Saçı ıslakken sert şekilde taramamak
 
+Evde kullanılan setlerle salon uygulaması arasındaki farkı (ürün, süre, kalıcılık ve riskler) [Evde mi, Kuaförde mi Saç Laminasyonu?](/blog/evde-mi-kuaforde-mi-sac-laminasyonu) yazımızda ayrı ayrı anlattık.
+
 Uygulamayı tekrarlamak isterseniz önceki etkinin geçmesini bekliyoruz. Aralığı saçınızın o günkü durumuna bakarak birlikte belirliyor, arada besleyici bir bakım öneriyoruz. Saçlı deriyi de dinlendirmek isterseniz randevuyu [saç spa](/hizmetler/sac-spa) ile birleştirebiliriz.
 
 ## Kaş laminasyonundan farkı ne?

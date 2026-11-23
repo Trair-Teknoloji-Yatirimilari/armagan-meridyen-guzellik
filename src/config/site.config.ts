@@ -969,6 +969,11 @@ export const services: Service[] = [
           "Sonuç; saçın mevcut rengine, yapısına ve geçmiş işlemlere göre kişiden kişiye değişir. Belirli bir ton ya da kalıcılık garantisi vermiyoruz.",
         ],
       },
+      { t: "h2", text: "Saç Laminasyonu" },
+      {
+        t: "p",
+        text: 'Saç laminasyonu, saç telinin etrafını ince bir tabakayla kaplayarak daha parlak ve düzgün bir görünüm hedefleyen bir bakım uygulaması. Saçın rengini değiştirmiyor, kalıcı olarak düzleştirmiyor; etkisi kalıcı değil, saç yıkandıkça azalıyor. Saçı mat görünenler, kabarma ve elektriklenmeden rahatsız olanlar ya da özel bir gün öncesi geçici bir bakım arayanlar için uygun. Salonda uygulama genellikle 1–2 saat sürüyor; süre saçın boyuna, kalınlığına ve seçilen ürüne göre değişiyor. Saçınız boyalıysa ya da yakın zamanda kimyasal işlem gördüyse randevu başında söylemeniz önemli. Ayrıntı için <a href="/blog/sac-laminasyonu-nedir">Saç Laminasyonu Nedir?</a> ve <a href="/blog/evde-mi-kuaforde-mi-sac-laminasyonu">Evde mi, Kuaförde mi?</a> yazılarımıza bakabilirsiniz.',
+      },
       { t: "h2", text: "Saç bakımıyla birlikte" },
       {
         t: "p",
@@ -992,6 +997,14 @@ export const services: Service[] = [
       {
         q: "Röfle mi balyaj mı?",
         a: "Balyaj daha yumuşak ve doğal geçişler verir; röfle daha belirgin ve düzenli açıklık sağlar. Saç renginize ve bakım alışkanlığınıza göre birlikte karar veriyoruz.",
+      },
+      {
+        q: "Saç laminasyonu ne kadar kalıcı?",
+        a: "Etkisi kalıcı değil. Uygulama saç telinin dışında ince bir film oluşturduğu için saç yıkandıkça ve yenilendikçe yavaş yavaş azalıyor; genellikle birkaç hafta boyunca belirgin kalıyor. Saç yapınıza, yıkama sıklığınıza ve kullandığınız ürünlere göre bu süre değişir. Sülfatsız şampuan kullanmak ve çok sıcak suyla yıkamamak etkiyi biraz daha uzatıyor.",
+      },
+      {
+        q: "Kuaförde saç laminasyonu ne kadar sürer?",
+        a: "Salonda uygulama genellikle 1–2 saat arasında tamamlanıyor. Süre saçın boyuna, kalınlığına ve seçilen ürüne göre değişiyor; randevu alırken size ayıracağımız zamanı önceden paylaşıyoruz.",
       },
     ],
   },
