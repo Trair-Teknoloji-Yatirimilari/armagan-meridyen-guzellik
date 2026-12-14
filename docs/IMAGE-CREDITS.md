@@ -78,6 +78,8 @@ diskte gerçekten bulunduğunu build sırasında doğrular.
 | kas-laminasyonu-nedir | 800, 1200 | Unsplash `2IK78QZhkfo` | Unsplash / takwa abdo |
 | lazer-epilasyon-kac-seans-surer | 800, 1200, 1600 | Unsplash `szpFxaqS658` | Unsplash / Farhad Ibrahimzade |
 | ipek-kirpik-ne-kadar-dayanir | 800, 1200, 1600 | Unsplash `sRSRuxkOuzI` | Unsplash / Hayley Kim Studios |
+| kalici-oje-mi-protez-tirnak-mi | 800, 1200, 1600 | Unsplash `IYa5Dnj9qWE` (indirme 2026-12-14) | Unsplash / Stefan Lehner |
+| kisin-sac-bakimi | 800, 1200, 1600 | Unsplash `yeDZTvHgIHs` (indirme 2026-12-14) | Unsplash / Ashley Levinson |
 
 Her yazı için ayrıca **`<slug>-og.jpg` (1200x630, ≤250 KB)** üretiliyor:
 `og:image` ve `twitter:image` bunu gösteriyor. WebP değil JPEG, çünkü WhatsApp

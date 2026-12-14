@@ -61,6 +61,8 @@ Dolgu zamanını uzun süre geçirmek, kırılma ve kalkma riskini artırır. Ka
 
 Protez tırnağın doğal tırnağa verdiği zararın büyük kısmı, yanlış çıkarma yönteminden kaynaklanır. Çekerek ya da kaldırarak çıkarılan protez, doğal tırnağın üst katmanlarını da beraberinde koparabilir. Salonumuzda çıkarma işlemini, kullanılan malzemeye uygun yöntemle ve tırnağı inceltmeden yapıyoruz. Bir süre ara vermek isterseniz, çıkarma sonrasında tırnak bakımı için önerilerimizi de paylaşıyoruz.
 
+Uzunluk istemiyor, yalnızca rengin haftalarca düzgün kalmasını istiyorsanız kalıcı oje de bir seçenek. İkisinin farkını [Kalıcı Oje mi, Protez Tırnak mı?](/blog/kalici-oje-mi-protez-tirnak-mi) yazımızda tablo hâlinde anlattık.
+
 ## Kimler önce kontrol ettirmeli?
 
 Tırnakta veya tırnak çevresinde kızarıklık, şişlik, renk değişikliği, ağrı ya da mantar şüphesi varsa uygulama ertelenmelidir; bu durumda önce bir hekime danışmanız gerekir. Daha önce tırnak ürünlerine karşı hassasiyet yaşadıysanız bunu randevu öncesinde mutlaka belirtin.
